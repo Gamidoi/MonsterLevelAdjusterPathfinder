@@ -1,0 +1,45 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_KATE_FILES_MODE</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-kate-files-mode">
+<span id="variable:CMAKE_KATE_FILES_MODE"><!--f--></span><h1 class="definition">CMAKE_KATE_FILES_MODE</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.27.</span></p>
+</div>
+<p>This cache variable is used by the Kate project generator and controls
+to what mode the <code class="docutils literal notranslate"><span class="pre">files</span></code> entry in the project file will be set.  See
+<span class="target" id="index-0-manual:cmake-generators(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-generators.7.html#manual:cmake-generators(7)" title="cmake-generators(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">cmake-generators(7)</span></code></a>.</p>
+<p>Possible values are <code class="docutils literal notranslate"><span class="pre">AUTO</span></code>, <code class="docutils literal notranslate"><span class="pre">SVN</span></code>, <code class="docutils literal notranslate"><span class="pre">GIT</span></code>, <code class="docutils literal notranslate"><span class="pre">HG</span></code>, <code class="docutils literal notranslate"><span class="pre">FOSSIL</span></code> and <code class="docutils literal notranslate"><span class="pre">LIST</span></code>.</p>
+<p>When set to <code class="docutils literal notranslate"><span class="pre">LIST</span></code>, CMake will put the list of source files known to CMake
+in the project file.
+When set to <code class="docutils literal notranslate"><span class="pre">SVN</span></code>, <code class="docutils literal notranslate"><span class="pre">GIT</span></code>, <code class="docutils literal notranslate"><span class="pre">HG</span></code> or <code class="docutils literal notranslate"><span class="pre">FOSSIL</span></code>, CMake will set
+the generated project accordingly to Subversion, git, Mercurial
+or Fossil, and Kate will then use the respective command line tool to
+retrieve the list of files in the project.
+When unset or set to <code class="docutils literal notranslate"><span class="pre">AUTO</span></code>, CMake will try to detect whether the
+source directory is part of a git or svn checkout or not, and put the
+respective entry into the project file.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

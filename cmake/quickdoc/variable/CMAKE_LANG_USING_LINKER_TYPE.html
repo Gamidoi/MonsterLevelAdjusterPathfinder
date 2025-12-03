@@ -1,0 +1,72 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_&lt;LANG&gt;_USING_LINKER_&lt;TYPE&gt;</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-lang-using-linker-type">
+<span id="variable:CMAKE_<LANG>_USING_LINKER_<TYPE>"><!--f--></span><h1 class="definition">CMAKE_&lt;LANG&gt;_USING_LINKER_&lt;TYPE&gt;</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.29.</span></p>
+</div>
+<p>This variable defines how to specify the <code class="docutils literal notranslate"><span class="pre">&lt;TYPE&gt;</span></code> linker for the link step,
+as controlled by the <span class="target" id="index-0-variable:CMAKE_LINKER_TYPE"><!--f--></span><a class="reference internal" href="variable/CMAKE_LINKER_TYPE.html#variable:CMAKE_LINKER_TYPE" title="CMAKE_LINKER_TYPE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_LINKER_TYPE</span></code></a> variable or the
+<span class="target" id="index-0-prop_tgt:LINKER_TYPE"><!--f--></span><a class="reference internal" href="prop_tgt/LINKER_TYPE.html#prop_tgt:LINKER_TYPE" title="LINKER_TYPE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">LINKER_TYPE</span></code></a> target property. Depending on the value of the
+<span class="target" id="index-0-variable:CMAKE_&lt;LANG&gt;_LINK_MODE"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_LINK_MODE.html#variable:CMAKE_&lt;LANG&gt;_LINK_MODE" title="CMAKE_&lt;LANG&gt;_LINK_MODE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_LINK_MODE</span></code></a> variable,
+<code class="docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_USING_LINKER_&lt;TYPE&gt;</span></code> can hold compiler flags for the link step,
+or the path to the linker tool.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 4.0.</span></p>
+</div>
+<p>The type of information stored in this variable is now determined by the
+<span class="target" id="index-1-variable:CMAKE_&lt;LANG&gt;_LINK_MODE"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_LINK_MODE.html#variable:CMAKE_&lt;LANG&gt;_LINK_MODE" title="CMAKE_&lt;LANG&gt;_LINK_MODE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_LINK_MODE</span></code></a> variable instead of the
+<span class="target" id="index-0-variable:CMAKE_&lt;LANG&gt;_USING_LINKER_MODE"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_USING_LINKER_MODE.html#variable:CMAKE_&lt;LANG&gt;_USING_LINKER_MODE" title="CMAKE_&lt;LANG&gt;_USING_LINKER_MODE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_USING_LINKER_MODE</span></code></a> variable.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The specified linker tool is generally expected to be accessible through
+the <code class="docutils literal notranslate"><span class="pre">PATH</span></code> environment variable.</p>
+</div>
+<p>For example, the <code class="docutils literal notranslate"><span class="pre">LLD</span></code> linker for <code class="docutils literal notranslate"><span class="pre">GNU</span></code> compilers is defined like so:</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="c"># CMAKE_C_LINK_MODE holds value &quot;DRIVER&quot;</span>
+<span class="nf">set(</span><span class="no">CMAKE_C_USING_LINKER_LLD</span><span class="w"> </span><span class="s">&quot;-fuse-ld=lld&quot;</span><span class="nf">)</span>
+</pre></div>
+</div>
+<p>On the <code class="docutils literal notranslate"><span class="pre">Windows</span></code> platform with <code class="docutils literal notranslate"><span class="pre">Clang</span></code> compilers simulating <code class="docutils literal notranslate"><span class="pre">MSVC</span></code> with
+<code class="docutils literal notranslate"><span class="pre">GNU</span></code> front-end:</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="c"># CMAKE_C_LINK_MODE holds value &quot;DRIVER&quot;</span>
+<span class="nf">set(</span><span class="no">CMAKE_C_USING_LINKER_LLD</span><span class="w"> </span><span class="s">&quot;-fuse-ld=lld-link&quot;</span><span class="nf">)</span>
+</pre></div>
+</div>
+<p>And for the <code class="docutils literal notranslate"><span class="pre">MSVC</span></code> compiler or <code class="docutils literal notranslate"><span class="pre">Clang</span></code> compilers simulating <code class="docutils literal notranslate"><span class="pre">MSVC</span></code> with
+<code class="docutils literal notranslate"><span class="pre">MSVC</span></code> front-end, the linker is invoked directly, not via the compiler
+front-end:</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="c"># CMAKE_C_LINK_MODE holds value &quot;LINKER&quot;</span>
+<span class="nf">set(</span><span class="no">CMAKE_C_USING_LINKER_LLD</span><span class="w"> </span><span class="s">&quot;/path/to/lld-link.exe&quot;</span><span class="nf">)</span>
+</pre></div>
+</div>
+<p>A custom linker type can also be defined, usually in a toolchain file:</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="nf">set(</span><span class="no">CMAKE_LINKER_TYPE</span><span class="w"> </span><span class="nb">lld_launcher</span><span class="nf">)</span>
+<span class="nf">set(</span><span class="nb">CMAKE_C_USING_LINKER_lld_launcher</span><span class="w"> </span><span class="s">&quot;-fuse-ld=/path/to/lld-launcher.sh&quot;</span><span class="nf">)</span>
+</pre></div>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

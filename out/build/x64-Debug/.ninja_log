@@ -1,0 +1,24 @@
+# ninja log v6
+154	181	7863756765693637	CMakeFiles/MonsterLevelAdjusterHapke.dir/StatScaler.cpp.obj.modmap	5a0ce91e7d3c00f1
+21	121	7863756764133282	CMakeFiles/MonsterLevelAdjusterHapke.dir/DamageRollReader.cpp.obj.ddi	b2577266720474f2
+18	124	7863756764103274	CMakeFiles/MonsterLevelAdjusterHapke.dir/StatScaler.cpp.obj.ddi	46162f326de63a08
+11	149	7863756764033265	CMakeFiles/MonsterLevelAdjusterHapke.dir/main.cpp.obj.ddi	44da91a9391366e8
+154	181	7863756765693637	C:/Users/Gamidoi/Desktop/CIS 161 C++/MonsterLevelAdjusterHapke/out/build/x64-Debug/CMakeFiles/MonsterLevelAdjusterHapke.dir/CXXModules.json	5a0ce91e7d3c00f1
+15	154	7863756764073272	CMakeFiles/MonsterLevelAdjusterHapke.dir/Monster.cpp.obj.ddi	a409f903b95f90a1
+154	181	7863756765693637	CMakeFiles/MonsterLevelAdjusterHapke.dir/CXX.dd	5a0ce91e7d3c00f1
+154	181	7863756765693637	CMakeFiles/MonsterLevelAdjusterHapke.dir/Monster.cpp.obj.modmap	5a0ce91e7d3c00f1
+154	181	7863756765693637	CMakeFiles/MonsterLevelAdjusterHapke.dir/main.cpp.obj.modmap	5a0ce91e7d3c00f1
+154	181	7863756765693637	CMakeFiles/MonsterLevelAdjusterHapke.dir/DamageRollReader.cpp.obj.modmap	5a0ce91e7d3c00f1
+192	626	7863756765843672	CMakeFiles/MonsterLevelAdjusterHapke.dir/DamageRollReader.cpp.obj	89c484f3498358c2
+188	703	7863756765803667	CMakeFiles/MonsterLevelAdjusterHapke.dir/StatScaler.cpp.obj	f0ce0728944379db
+182	932	7863756765743653	CMakeFiles/MonsterLevelAdjusterHapke.dir/main.cpp.obj	4435d6562c38d1b
+185	1062	7863756765773657	CMakeFiles/MonsterLevelAdjusterHapke.dir/Monster.cpp.obj	a83d7e6c709082de
+1062	1213	7863756774545635	MonsterLevelAdjusterHapke.exe	e5082f998a06487a
+11	28	7863756763703187	clean	8c45b54705a541e8
+7	27	7863761482433842	CMakeFiles/MonsterLevelAdjusterHapke.dir/CXX.dd	454c15b9b8c7ff93
+7	27	7863761482433842	C:/Users/Gamidoi/Desktop/CIS 161 C++/MonsterLevelAdjusterHapke/out/build/x64-Debug/CMakeFiles/MonsterLevelAdjusterHapke.dir/CXXModules.json	454c15b9b8c7ff93
+7	27	7863761482433842	CMakeFiles/MonsterLevelAdjusterHapke.dir/main.cpp.obj.modmap	454c15b9b8c7ff93
+7	27	7863761482433842	CMakeFiles/MonsterLevelAdjusterHapke.dir/Monster.cpp.obj.modmap	454c15b9b8c7ff93
+7	27	7863761482433842	CMakeFiles/MonsterLevelAdjusterHapke.dir/StatScaler.cpp.obj.modmap	454c15b9b8c7ff93
+7	27	7863761482433842	CMakeFiles/MonsterLevelAdjusterHapke.dir/DamageRollReader.cpp.obj.modmap	454c15b9b8c7ff93
+29	137	7863761482663896	MonsterLevelAdjusterHapke.exe	bea48ec485543f04

@@ -1,0 +1,43 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_SKIP_TEST_ALL_DEPENDENCY</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-skip-test-all-dependency">
+<span id="variable:CMAKE_SKIP_TEST_ALL_DEPENDENCY"><!--f--></span><h1 class="definition">CMAKE_SKIP_TEST_ALL_DEPENDENCY</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.29.</span></p>
+</div>
+<p>Control whether the <code class="docutils literal notranslate"><span class="pre">test</span></code> target depends on the <code class="docutils literal notranslate"><span class="pre">all</span></code> target.</p>
+<p>If this variable is not defined, or is set to <code class="docutils literal notranslate"><span class="pre">TRUE</span></code>, then the
+<code class="docutils literal notranslate"><span class="pre">test</span></code> (or <code class="docutils literal notranslate"><span class="pre">RUN_TESTS</span></code>) target does not depend on the
+<code class="docutils literal notranslate"><span class="pre">all</span></code> (or <code class="docutils literal notranslate"><span class="pre">ALL_BUILD</span></code>) target.  When the <code class="docutils literal notranslate"><span class="pre">test</span></code> target is built,
+e.g., via <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">test</span></code>, the test process will start immediately,
+regardless of whether the project has been completely built or not.</p>
+<p>If <code class="docutils literal notranslate"><span class="pre">CMAKE_SKIP_TEST_ALL_DEPENDENCY</span></code> is explicitly set to <code class="docutils literal notranslate"><span class="pre">FALSE</span></code>,
+then the <code class="docutils literal notranslate"><span class="pre">test</span></code> target will depend on the <code class="docutils literal notranslate"><span class="pre">all</span></code> target.  When the
+<code class="docutils literal notranslate"><span class="pre">test</span></code> target is built, e.g., via <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">test</span></code>, the <code class="docutils literal notranslate"><span class="pre">all</span></code> target
+will be built first, and then the tests will run.</p>
+<p>See also <span class="target" id="index-0-variable:CMAKE_SKIP_INSTALL_ALL_DEPENDENCY"><!--f--></span><a class="reference internal" href="variable/CMAKE_SKIP_INSTALL_ALL_DEPENDENCY.html#variable:CMAKE_SKIP_INSTALL_ALL_DEPENDENCY" title="CMAKE_SKIP_INSTALL_ALL_DEPENDENCY"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_SKIP_INSTALL_ALL_DEPENDENCY</span></code></a>.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

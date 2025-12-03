@@ -1,0 +1,56 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0101</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0101">
+<span id="policy:CMP0101"><!--f--></span><h1 class="definition">CMP0101</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.17.</span></p>
+</div>
+<p><span class="target" id="index-0-command:target_compile_options"><!--f--></span><a class="reference internal" href="command/target_compile_options.html#command:target_compile_options" title="target_compile_options"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">target_compile_options()</span></code></a> now always honors the <code class="docutils literal notranslate"><span class="pre">BEFORE</span></code> keyword.</p>
+<p>In CMake 3.16 and below, the <span class="target" id="index-1-command:target_compile_options"><!--f--></span><a class="reference internal" href="command/target_compile_options.html#command:target_compile_options" title="target_compile_options"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">target_compile_options()</span></code></a> command
+ignores the <code class="docutils literal notranslate"><span class="pre">BEFORE</span></code> keyword when inserting items into the
+<span class="target" id="index-0-prop_tgt:COMPILE_OPTIONS"><!--f--></span><a class="reference internal" href="prop_tgt/COMPILE_OPTIONS.html#prop_tgt:COMPILE_OPTIONS" title="COMPILE_OPTIONS"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">COMPILE_OPTIONS</span></code></a> target property (<code class="docutils literal notranslate"><span class="pre">PRIVATE</span></code> and <code class="docutils literal notranslate"><span class="pre">PUBLIC</span></code>
+items).  CMake 3.17 and later honors the <code class="docutils literal notranslate"><span class="pre">BEFORE</span></code> keyword in all cases.
+This policy provides compatibility for projects that have not been updated
+to expect the new behavior.</p>
+<p>The behavior of inserting items into the <span class="target" id="index-0-prop_tgt:INTERFACE_COMPILE_OPTIONS"><!--f--></span><a class="reference internal" href="prop_tgt/INTERFACE_COMPILE_OPTIONS.html#prop_tgt:INTERFACE_COMPILE_OPTIONS" title="INTERFACE_COMPILE_OPTIONS"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">INTERFACE_COMPILE_OPTIONS</span></code></a>
+target property (<code class="docutils literal notranslate"><span class="pre">PUBLIC</span></code> and <code class="docutils literal notranslate"><span class="pre">INTERFACE</span></code> items) is not affected by this
+policy.  The <code class="docutils literal notranslate"><span class="pre">BEFORE</span></code> keyword has always been honored when adding items to
+<span class="target" id="index-1-prop_tgt:INTERFACE_COMPILE_OPTIONS"><!--f--></span><a class="reference internal" href="prop_tgt/INTERFACE_COMPILE_OPTIONS.html#prop_tgt:INTERFACE_COMPILE_OPTIONS" title="INTERFACE_COMPILE_OPTIONS"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">INTERFACE_COMPILE_OPTIONS</span></code></a>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior for this policy is to not honor the <code class="docutils literal notranslate"><span class="pre">BEFORE</span></code> keyword
+when inserting into the <span class="target" id="index-1-prop_tgt:COMPILE_OPTIONS"><!--f--></span><a class="reference internal" href="prop_tgt/COMPILE_OPTIONS.html#prop_tgt:COMPILE_OPTIONS" title="COMPILE_OPTIONS"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">COMPILE_OPTIONS</span></code></a> property.
+The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior for this policy is to honor the <code class="docutils literal notranslate"><span class="pre">BEFORE</span></code> keyword in
+all cases.</p>
+<p>This policy was introduced in CMake version 3.17.
+It may be set by <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it is not set, CMake does <em>not</em> warn, and uses <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of a policy is
+<span class="target" id="index-0-manual:cmake-policies(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-policies.7.html#manual:cmake-policies(7)" title="cmake-policies(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">deprecated</span> <span class="pre">by</span> <span class="pre">definition</span></code></a>
+and may be removed in a future version of CMake.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

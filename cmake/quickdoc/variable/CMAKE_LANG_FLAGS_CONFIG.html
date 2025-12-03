@@ -1,0 +1,41 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_&lt;LANG&gt;_FLAGS_&lt;CONFIG&gt;</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-lang-flags-config">
+<span id="variable:CMAKE_<LANG>_FLAGS_<CONFIG>"><!--f--></span><h1 class="definition">CMAKE_&lt;LANG&gt;_FLAGS_&lt;CONFIG&gt;</h1>
+<p>Language-wide flags for language <code class="docutils literal notranslate"><span class="pre">&lt;LANG&gt;</span></code> used when building for
+the <code class="docutils literal notranslate"><span class="pre">&lt;CONFIG&gt;</span></code> configuration.  These flags will be passed to all
+invocations of the compiler in the corresponding configuration.
+This includes invocations that drive compiling and those that drive
+linking.</p>
+<p>The flags in this variable will be passed after those in the
+<span class="target" id="index-0-variable:CMAKE_&lt;LANG&gt;_FLAGS"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_FLAGS.html#variable:CMAKE_&lt;LANG&gt;_FLAGS" title="CMAKE_&lt;LANG&gt;_FLAGS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_FLAGS</span></code></a> variable.  On invocations driving compiling,
+flags from both variables will be passed before flags added by commands
+such as <span class="target" id="index-0-command:add_compile_options"><!--f--></span><a class="reference internal" href="command/add_compile_options.html#command:add_compile_options" title="add_compile_options"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_compile_options()</span></code></a> and <span class="target" id="index-0-command:target_compile_options"><!--f--></span><a class="reference internal" href="command/target_compile_options.html#command:target_compile_options" title="target_compile_options"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">target_compile_options()</span></code></a>.
+On invocations driving linking, they will be passed before flags added by
+commands such as <span class="target" id="index-0-command:add_link_options"><!--f--></span><a class="reference internal" href="command/add_link_options.html#command:add_link_options" title="add_link_options"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_link_options()</span></code></a> and
+<span class="target" id="index-0-command:target_link_options"><!--f--></span><a class="reference internal" href="command/target_link_options.html#command:target_link_options" title="target_link_options"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">target_link_options()</span></code></a>.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

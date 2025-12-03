@@ -1,0 +1,54 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_VS_VERSION_BUILD_NUMBER</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-vs-version-build-number">
+<span id="variable:CMAKE_VS_VERSION_BUILD_NUMBER"><!--f--></span><h1 class="definition">CMAKE_VS_VERSION_BUILD_NUMBER</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.26.</span></p>
+</div>
+<p>Visual Studio version.</p>
+<p><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-generators.7.html#visual-studio-generators"><span class="std std-ref">Visual Studio Generators</span></a> for VS 2017 and above set this
+variable to the Visual Studio version build number in the format
+<code class="docutils literal notranslate"><span class="pre">&lt;major&gt;.&lt;minor&gt;.&lt;date&gt;.&lt;build&gt;</span></code>.</p>
+<p>The components are:</p>
+<p><code class="docutils literal notranslate"><span class="pre">&lt;major&gt;.&lt;minor&gt;</span></code></p>
+<blockquote>
+<div><p>The VS major and minor version numbers.
+These are the same as the release version numbers.</p>
+</div></blockquote>
+<p><code class="docutils literal notranslate"><span class="pre">&lt;date&gt;</span></code></p>
+<blockquote>
+<div><p>A build date in the format <code class="docutils literal notranslate"><span class="pre">MMMDD</span></code>, where <code class="docutils literal notranslate"><span class="pre">MMM</span></code> is a month index
+since an epoch used by Microsoft, and <code class="docutils literal notranslate"><span class="pre">DD</span></code> is a day in that month.</p>
+</div></blockquote>
+<p><code class="docutils literal notranslate"><span class="pre">&lt;build&gt;</span></code></p>
+<blockquote>
+<div><p>A build index on the day represented by <code class="docutils literal notranslate"><span class="pre">&lt;date&gt;</span></code>.</p>
+</div></blockquote>
+<p>The build number is reported by <code class="docutils literal notranslate"><span class="pre">vswhere</span></code> as <code class="docutils literal notranslate"><span class="pre">installationVersion</span></code>.
+For example, VS 16.11.10 has build number <code class="docutils literal notranslate"><span class="pre">16.11.32126.315</span></code>.</p>
+<p>See also the <span class="target" id="index-0-variable:CMAKE_GENERATOR_INSTANCE"><!--f--></span><a class="reference internal" href="variable/CMAKE_GENERATOR_INSTANCE.html#variable:CMAKE_GENERATOR_INSTANCE" title="CMAKE_GENERATOR_INSTANCE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_GENERATOR_INSTANCE</span></code></a> variable.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

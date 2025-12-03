@@ -1,0 +1,52 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0185</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0185">
+<span id="policy:CMP0185"><!--f--></span><h1 class="definition">CMP0185</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 4.0.</span></p>
+</div>
+<p><span class="target" id="index-0-module:FindRuby"><!--f--></span><a class="reference internal" href="module/FindRuby.html#module:FindRuby" title="FindRuby"><code class="xref cmake cmake-module docutils literal notranslate"><span class="pre">FindRuby</span></code></a> no longer provides upper-case <code class="docutils literal notranslate"><span class="pre">RUBY_*</span></code> variables.</p>
+<p><span class="target" id="index-1-module:FindRuby"><!--f--></span><a class="reference internal" href="module/FindRuby.html#module:FindRuby" title="FindRuby"><code class="xref cmake cmake-module docutils literal notranslate"><span class="pre">FindRuby</span></code></a> in CMake 3.31 and below provided result variables
+named with an upper-case <code class="docutils literal notranslate"><span class="pre">RUBY_</span></code> prefix.  CMake 3.18 renamed them
+with a <code class="docutils literal notranslate"><span class="pre">Ruby_</span></code> prefix to match the name of the package, but continued
+to provide the upper-case <code class="docutils literal notranslate"><span class="pre">RUBY_</span></code> variables for compatibility.</p>
+<p>CMake 4.0 and above prefer to provide only <code class="docutils literal notranslate"><span class="pre">Ruby_</span></code> variables and no
+longer provide <code class="docutils literal notranslate"><span class="pre">RUBY_</span></code> variables.  This policy provides compatibility
+with projects that have not been updated.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior for this policy is to provide both <code class="docutils literal notranslate"><span class="pre">Ruby_</span></code> and
+<code class="docutils literal notranslate"><span class="pre">RUBY_</span></code> variables.  The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior for this policy is to provide
+only <code class="docutils literal notranslate"><span class="pre">Ruby_</span></code> variables and not <code class="docutils literal notranslate"><span class="pre">RUBY_</span></code> variables.</p>
+<p>This policy was introduced in CMake version 4.0.
+It may be set by <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it is not set, CMake does <em>not</em> warn, and uses <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of a policy is
+<span class="target" id="index-0-manual:cmake-policies(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-policies.7.html#manual:cmake-policies(7)" title="cmake-policies(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">deprecated</span> <span class="pre">by</span> <span class="pre">definition</span></code></a>
+and may be removed in a future version of CMake.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIX_SHARED_LIBRARY_ARCHIVE</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="aix-shared-library-archive">
+<span id="prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><h1 class="definition">AIX_SHARED_LIBRARY_ARCHIVE</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.31.</span></p>
+</div>
+<p>On AIX, enable or disable creation of a shared library archive
+for a <code class="docutils literal notranslate"><span class="pre">SHARED</span></code> library target:</p>
+<ul>
+<li><p>If enabled, the shared object <code class="docutils literal notranslate"><span class="pre">.so</span></code> file is placed inside
+an archive <code class="docutils literal notranslate"><span class="pre">.a</span></code> file.  This is the preferred convention on AIX.</p>
+<p>The shared object name in the archive encodes version information from
+the <span class="target" id="index-0-prop_tgt:SOVERSION"><!--f--></span><a class="reference internal" href="prop_tgt/SOVERSION.html#prop_tgt:SOVERSION" title="SOVERSION"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">SOVERSION</span></code></a> target property, if set, and otherwise from
+the <span class="target" id="index-0-prop_tgt:VERSION"><!--f--></span><a class="reference internal" href="prop_tgt/VERSION.html#prop_tgt:VERSION" title="VERSION"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">VERSION</span></code></a> target property, if set.</p>
+</li>
+<li><p>If disabled, a plain shared object <code class="docutils literal notranslate"><span class="pre">.so</span></code> file is produced.
+This is consistent with other UNIX platforms.</p></li>
+</ul>
+<p>This property defaults to <span class="target" id="index-0-variable:CMAKE_AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><a class="reference internal" href="variable/CMAKE_AIX_SHARED_LIBRARY_ARCHIVE.html#variable:CMAKE_AIX_SHARED_LIBRARY_ARCHIVE" title="CMAKE_AIX_SHARED_LIBRARY_ARCHIVE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_AIX_SHARED_LIBRARY_ARCHIVE</span></code></a>
+if that variable is set when a non-imported <code class="docutils literal notranslate"><span class="pre">SHARED</span></code> library target
+is created by <span class="target" id="index-0-command:add_library"><!--f--></span><a class="reference internal" href="command/add_library.html#command:add_library" title="add_library"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_library()</span></code></a>.  Imported targets must explicitly
+enable <code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code> if they import an AIX
+shared library archive.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 4.0: </span>For a non-imported target, if this property is not set, the
+default is <em>enabled</em>.  See policy <span class="target" id="index-0-policy:CMP0182"><!--f--></span><a class="reference internal" href="policy/CMP0182.html#policy:CMP0182" title="CMP0182"><code class="xref cmake cmake-policy docutils literal notranslate"><span class="pre">CMP0182</span></code></a>.</p>
+<p>In CMake 3.31, policy <span class="target" id="index-1-policy:CMP0182"><!--f--></span><a class="reference internal" href="policy/CMP0182.html#policy:CMP0182" title="CMP0182"><code class="xref cmake cmake-policy docutils literal notranslate"><span class="pre">CMP0182</span></code></a> did not exist,
+so the default was <em>disabled</em>.</p>
+<p>In CMake 3.30 and lower, <code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code>
+did not exist, so the default was <em>disabled</em>.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

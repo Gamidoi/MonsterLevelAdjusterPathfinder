@@ -1,0 +1,71 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0157</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0157">
+<span id="policy:CMP0157"><!--f--></span><h1 class="definition">CMP0157</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.29.</span></p>
+</div>
+<p>Swift compilation mode is selected by an abstraction.</p>
+<p>The Swift compiler can compile modules in different modes. The desired build
+mode depends whether the developer is iterating and wants to incrementally make
+changes, or if they are building a release for distribution and want more
+optimizations applied to the resulting binary.</p>
+<p>CMake versions 3.26 through 3.28 build Swift binaries with whole-module
+optimizations enabled when configured in a non-debug build type.
+For CMake versions earlier than 3.26, the developer needs to specify
+the necessary flag manually for the <a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-generators.7.html#ninja-generators"><span class="std std-ref">Ninja Generators</span></a>, and cannot
+not specify whole-module optimizations to the <span class="target" id="index-0-generator:Xcode"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/generator/Xcode.html#generator:Xcode" title="Xcode"><code class="xref cmake cmake-generator docutils literal notranslate"><span class="pre">Xcode</span></code></a> generator.</p>
+<p>CMake versions 3.29 and above prefer to set the compilation mode using
+the <span class="target" id="index-0-prop_tgt:Swift_COMPILATION_MODE"><!--f--></span><a class="reference internal" href="prop_tgt/Swift_COMPILATION_MODE.html#prop_tgt:Swift_COMPILATION_MODE" title="Swift_COMPILATION_MODE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">Swift_COMPILATION_MODE</span></code></a> target property, which can be
+initialized by the <span class="target" id="index-0-variable:CMAKE_Swift_COMPILATION_MODE"><!--f--></span><a class="reference internal" href="variable/CMAKE_Swift_COMPILATION_MODE.html#variable:CMAKE_Swift_COMPILATION_MODE" title="CMAKE_Swift_COMPILATION_MODE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_Swift_COMPILATION_MODE</span></code></a> variable.</p>
+<p>This policy provides compatibility for projects that have not been updated.
+The policy setting takes effect as of the first <span class="target" id="index-0-command:project"><!--f--></span><a class="reference internal" href="command/project.html#command:project" title="project"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">project()</span></code></a> or
+<span class="target" id="index-0-command:enable_language"><!--f--></span><a class="reference internal" href="command/enable_language.html#command:enable_language" title="enable_language"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">enable_language()</span></code></a> command that enables the <code class="docutils literal notranslate"><span class="pre">Swift</span></code> language.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Once the policy has taken effect at the top of a project, that choice
+must be used throughout the tree. In projects that have nested projects
+in subdirectories, be sure to convert everything together.</p>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior for this policy builds all Swift targets in
+<code class="docutils literal notranslate"><span class="pre">wholemodule</span></code> mode for non-debug configurations.  <a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-generators.7.html#ninja-generators"><span class="std std-ref">Ninja Generators</span></a>
+prepend the <code class="docutils literal notranslate"><span class="pre">-wmo</span></code> flag to the default set of Swift flags.
+The <span class="target" id="index-1-generator:Xcode"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/generator/Xcode.html#generator:Xcode" title="Xcode"><code class="xref cmake cmake-generator docutils literal notranslate"><span class="pre">Xcode</span></code></a> generator sets the <code class="docutils literal notranslate"><span class="pre">SWIFT_COMPILATION_MODE</span></code>
+attribute to <code class="docutils literal notranslate"><span class="pre">wholemodule</span></code> in the generated Xcode project file.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior for this policy is to apply the compilation mode specified
+in the <span class="target" id="index-1-prop_tgt:Swift_COMPILATION_MODE"><!--f--></span><a class="reference internal" href="prop_tgt/Swift_COMPILATION_MODE.html#prop_tgt:Swift_COMPILATION_MODE" title="Swift_COMPILATION_MODE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">Swift_COMPILATION_MODE</span></code></a> target property, initialized as each
+target is created by the <span class="target" id="index-1-variable:CMAKE_Swift_COMPILATION_MODE"><!--f--></span><a class="reference internal" href="variable/CMAKE_Swift_COMPILATION_MODE.html#variable:CMAKE_Swift_COMPILATION_MODE" title="CMAKE_Swift_COMPILATION_MODE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_Swift_COMPILATION_MODE</span></code></a> variable.</p>
+<p>This policy was introduced in CMake version 3.29.
+It may be set by <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it is not set, CMake does <em>not</em> warn, and uses <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of a policy is
+<span class="target" id="index-0-manual:cmake-policies(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-policies.7.html#manual:cmake-policies(7)" title="cmake-policies(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">deprecated</span> <span class="pre">by</span> <span class="pre">definition</span></code></a>
+and may be removed in a future version of CMake.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

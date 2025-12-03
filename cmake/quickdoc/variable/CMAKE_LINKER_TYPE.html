@@ -1,0 +1,103 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_LINKER_TYPE</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-linker-type">
+<span id="variable:CMAKE_LINKER_TYPE"><!--f--></span><h1 class="definition">CMAKE_LINKER_TYPE</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.29.</span></p>
+</div>
+<p>Specify which linker will be used for the link step.</p>
+<p>This variable is used to initialize the <span class="target" id="index-0-prop_tgt:LINKER_TYPE"><!--f--></span><a class="reference internal" href="prop_tgt/LINKER_TYPE.html#prop_tgt:LINKER_TYPE" title="LINKER_TYPE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">LINKER_TYPE</span></code></a> property
+on each target created by a call to <span class="target" id="index-0-command:add_library"><!--f--></span><a class="reference internal" href="command/add_library.html#command:add_library" title="add_library"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_library()</span></code></a> or
+<span class="target" id="index-0-command:add_executable"><!--f--></span><a class="reference internal" href="command/add_executable.html#command:add_executable" title="add_executable"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_executable()</span></code></a>.  It is meaningful only for targets having a
+link step.  If set, its value is also used by the <span class="target" id="index-0-command:try_compile"><!--f--></span><a class="reference internal" href="command/try_compile.html#command:try_compile" title="try_compile"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">try_compile()</span></code></a>
+command.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>It is assumed that the linker specified is fully compatible with the default
+one the compiler would normally invoke. CMake will not do any option
+translation.</p>
+</div>
+<p>Linker types are case-sensitive and may only contain letters, numbers and
+underscores. Linker types defined in all uppercase are reserved for CMake's own
+built-in types. The pre-defined linker types are:</p>
+<dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">DEFAULT</span></code></dt><dd><p>This type corresponds to standard linking, essentially equivalent to the
+<span class="target" id="index-1-prop_tgt:LINKER_TYPE"><!--f--></span><a class="reference internal" href="prop_tgt/LINKER_TYPE.html#prop_tgt:LINKER_TYPE" title="LINKER_TYPE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">LINKER_TYPE</span></code></a> target property not being set at all.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">SYSTEM</span></code></dt><dd><p>Use the standard linker provided by the platform or toolchain. For example,
+this implies the Microsoft linker for all MSVC-compatible compilers.
+This type is supported for the following platform-compiler combinations:</p>
+<ul class="simple">
+<li><p>Linux: <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">LLVMFlang</span></code>, <code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code>
+compilers.</p></li>
+<li><p>Apple platforms: <code class="docutils literal notranslate"><span class="pre">AppleClang</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code>
+compilers.</p></li>
+<li><p>Windows: <code class="docutils literal notranslate"><span class="pre">MSVC</span></code>, <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code> compilers.</p></li>
+</ul>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">LLD</span></code></dt><dd><p>Use the <code class="docutils literal notranslate"><span class="pre">LLVM</span></code> linker. This type is supported for the following
+platform-compiler combinations:</p>
+<ul class="simple">
+<li><p>Linux: <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">LLVMFlang</span></code>, <code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code>
+compilers.</p></li>
+<li><p>Apple platforms: <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">AppleClang</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code> compilers.</p></li>
+<li><p>Windows: <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code> with MSVC-like front-end, <code class="docutils literal notranslate"><span class="pre">Clang</span></code> with
+GNU-like front-end, <code class="docutils literal notranslate"><span class="pre">MSVC</span></code>, <code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code> with MSVC-like front-end,
+and <code class="docutils literal notranslate"><span class="pre">Swift</span></code>.</p></li>
+</ul>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">BFD</span></code></dt><dd><p>Use the <code class="docutils literal notranslate"><span class="pre">GNU</span></code> linker.  This type is supported for the following
+platform-compiler combinations:</p>
+<ul class="simple">
+<li><p>Linux: <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">LLVMFlang</span></code>, and <code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code> compilers.</p></li>
+<li><p>Windows: <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code> with GNU-like front-end.</p></li>
+</ul>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">GOLD</span></code></dt><dd><p>Supported on Linux platform with <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">LLVMFlang</span></code>,
+<code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code> compilers.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">MOLD</span></code></dt><dd><p>Use the <a class="reference external" href="https://github.com/rui314/mold">mold linker</a>. This type is
+supported on the following platform-compiler combinations:</p>
+<ul class="simple">
+<li><p>Linux: <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>, <code class="docutils literal notranslate"><span class="pre">LLVMFlang</span></code>, and <code class="docutils literal notranslate"><span class="pre">NVIDIA</span></code> compilers.</p></li>
+<li><p>Apple platforms: <code class="docutils literal notranslate"><span class="pre">Clang</span></code> and <code class="docutils literal notranslate"><span class="pre">AppleClang</span></code> compilers (acts as an
+alias to the <a class="reference external" href="https://github.com/bluewhalesystems/sold">sold linker</a>).</p></li>
+</ul>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">SOLD</span></code></dt><dd><p>Use the <a class="reference external" href="https://github.com/bluewhalesystems/sold">sold linker</a>. This type is only supported on Apple platforms
+with <code class="docutils literal notranslate"><span class="pre">Clang</span></code> and <code class="docutils literal notranslate"><span class="pre">AppleClang</span></code> compilers.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">APPLE_CLASSIC</span></code></dt><dd><p>Use the Apple linker in the classic behavior (i.e. before <code class="docutils literal notranslate"><span class="pre">Xcode</span> <span class="pre">15.0</span></code>).
+This type is only supported on Apple platforms with <code class="docutils literal notranslate"><span class="pre">GNU</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code>,
+<code class="docutils literal notranslate"><span class="pre">AppleClang</span></code>, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code> compilers.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">MSVC</span></code></dt><dd><p>Use the Microsoft linker. This type is only supported on the Windows
+platform with <code class="docutils literal notranslate"><span class="pre">MSVC</span></code>, <code class="docutils literal notranslate"><span class="pre">Clang</span></code> with MSVC-like front-end, and <code class="docutils literal notranslate"><span class="pre">Swift</span></code>
+compilers.</p>
+</dd>
+</dl>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

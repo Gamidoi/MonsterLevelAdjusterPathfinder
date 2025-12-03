@@ -1,0 +1,50 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0059</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0059">
+<span id="policy:CMP0059"><!--f--></span><h1 class="definition">CMP0059</h1>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of this policy was removed
+in CMake version 4.0.
+This policy must be set to <code class="docutils literal notranslate"><span class="pre">NEW</span></code> by a call to
+<span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a> or <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a>.</p>
+</div>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.3.</span></p>
+</div>
+<p>Do not treat <code class="docutils literal notranslate"><span class="pre">DEFINITIONS</span></code> as a built-in directory property.</p>
+<p>CMake 3.3 and above no longer make a list of definitions available through
+the <span class="target" id="index-0-prop_dir:DEFINITIONS"><!--f--></span><a class="reference internal" href="prop_dir/DEFINITIONS.html#prop_dir:DEFINITIONS" title="DEFINITIONS"><code class="xref cmake cmake-prop_dir docutils literal notranslate"><span class="pre">DEFINITIONS</span></code></a> directory property.  The
+<span class="target" id="index-0-prop_dir:COMPILE_DEFINITIONS"><!--f--></span><a class="reference internal" href="prop_dir/COMPILE_DEFINITIONS.html#prop_dir:COMPILE_DEFINITIONS" title="COMPILE_DEFINITIONS"><code class="xref cmake cmake-prop_dir docutils literal notranslate"><span class="pre">COMPILE_DEFINITIONS</span></code></a> directory property may be used instead.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior for this policy is to provide the list of flags given
+so far to the <span class="target" id="index-0-command:add_definitions"><!--f--></span><a class="reference internal" href="command/add_definitions.html#command:add_definitions" title="add_definitions"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_definitions()</span></code></a> command.  The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior is
+to behave as a normal user-defined directory property.</p>
+<p>This policy was introduced in CMake version 3.3.
+Prior to removal in CMake version 4.0, it could be
+set by <span class="target" id="index-1-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-1-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it was not set, CMake warned, and used <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

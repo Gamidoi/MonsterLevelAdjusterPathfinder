@@ -1,0 +1,69 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0175</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0175">
+<span id="policy:CMP0175"><!--f--></span><h1 class="definition">CMP0175</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.31.</span></p>
+</div>
+<p><span class="target" id="index-0-command:add_custom_command"><!--f--></span><a class="reference internal" href="command/add_custom_command.html#command:add_custom_command" title="add_custom_command"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_custom_command()</span></code></a> rejects invalid arguments.</p>
+<p>CMake 3.30 and earlier silently ignored unsupported keywords and missing or
+invalid arguments for the different forms of the <span class="target" id="index-1-command:add_custom_command"><!--f--></span><a class="reference internal" href="command/add_custom_command.html#command:add_custom_command" title="add_custom_command"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">add_custom_command()</span></code></a>
+command. CMake 3.31 implements more rigorous argument checking and will flag
+invalid or missing arguments as errors.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of this policy will accept the same invalid keywords or
+arguments as CMake 3.30 and earlier. The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior will flag the
+following as errors that previously went unreported:</p>
+<ul class="simple">
+<li><p>The <code class="docutils literal notranslate"><span class="pre">OUTPUT</span></code> form does not accept <code class="docutils literal notranslate"><span class="pre">PRE_BUILD</span></code>, <code class="docutils literal notranslate"><span class="pre">PRE_LINK</span></code>, or
+<code class="docutils literal notranslate"><span class="pre">POST_BUILD</span></code> keywords.</p></li>
+<li><p>When the <code class="docutils literal notranslate"><span class="pre">APPEND</span></code> keyword is given, the <code class="docutils literal notranslate"><span class="pre">OUTPUT</span></code> form also does not
+accept <code class="docutils literal notranslate"><span class="pre">BYPRODUCTS</span></code>, <code class="docutils literal notranslate"><span class="pre">COMMAND_EXPAND_LISTS</span></code>, <code class="docutils literal notranslate"><span class="pre">DEPENDS_EXPLICIT_ONLY</span></code>,
+<code class="docutils literal notranslate"><span class="pre">DEPFILE</span></code>, <code class="docutils literal notranslate"><span class="pre">JOB_POOL</span></code>, <code class="docutils literal notranslate"><span class="pre">JOB_SERVER_AWARE</span></code>, <code class="docutils literal notranslate"><span class="pre">USES_TERMINAL</span></code>, or
+<code class="docutils literal notranslate"><span class="pre">VERBATIM</span></code> keywords.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">TARGET</span></code> form requires exactly one of <code class="docutils literal notranslate"><span class="pre">PRE_BUILD</span></code>, <code class="docutils literal notranslate"><span class="pre">PRE_LINK</span></code>, or
+<code class="docutils literal notranslate"><span class="pre">POST_BUILD</span></code> to be given.  Previously, if none were given, <code class="docutils literal notranslate"><span class="pre">POST_BUILD</span></code>
+was assumed, or if multiple keywords were given, the last one was used.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">TARGET</span></code> form does not accept <code class="docutils literal notranslate"><span class="pre">DEPENDS</span></code>, <code class="docutils literal notranslate"><span class="pre">DEPENDS_EXPLICIT_ONLY</span></code>,
+<code class="docutils literal notranslate"><span class="pre">DEPFILE</span></code>, <code class="docutils literal notranslate"><span class="pre">IMPLICIT_DEPENDS</span></code>, <code class="docutils literal notranslate"><span class="pre">MAIN_DEPENDENCY</span></code>, <code class="docutils literal notranslate"><span class="pre">JOB_POOL</span></code>, or
+<code class="docutils literal notranslate"><span class="pre">JOB_SERVER_AWARE</span></code> keywords.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">TARGET</span></code> form now requires at least one <code class="docutils literal notranslate"><span class="pre">COMMAND</span></code> to be given.</p></li>
+<li><p>If a keyword expects a value to be given after it, but no value is provided,
+that was previously treated as though the keyword was not given at all.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">COMMENT</span></code> keyword expects exactly one value after it.  If multiple
+values are given, or if the <code class="docutils literal notranslate"><span class="pre">COMMENT</span></code> keyword is given more than once,
+this is an error.</p></li>
+</ul>
+<p>This policy was introduced in CMake version 3.31.
+It may be set by <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it is not set, CMake warns, and uses <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of a policy is
+<span class="target" id="index-0-manual:cmake-policies(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-policies.7.html#manual:cmake-policies(7)" title="cmake-policies(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">deprecated</span> <span class="pre">by</span> <span class="pre">definition</span></code></a>
+and may be removed in a future version of CMake.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

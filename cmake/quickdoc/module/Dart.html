@@ -1,0 +1,48 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dart</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="dart">
+<span id="module:Dart"><!--f--></span><h1 class="definition">Dart</h1>
+<div class="deprecated">
+<p><span class="versionmodified deprecated">Deprecated since version 3.27: </span>This module is available only if policy <span class="target" id="index-0-policy:CMP0145"><!--f--></span><a class="reference internal" href="policy/CMP0145.html#policy:CMP0145" title="CMP0145"><code class="xref cmake cmake-policy docutils literal notranslate"><span class="pre">CMP0145</span></code></a>
+is not set to <code class="docutils literal notranslate"><span class="pre">NEW</span></code>.  Do not use it in new code.
+Use the <span class="target" id="index-0-module:CTest"><!--f--></span><a class="reference internal" href="module/CTest.html#module:CTest" title="CTest"><code class="xref cmake cmake-module docutils literal notranslate"><span class="pre">CTest</span></code></a> module instead.</p>
+</div>
+<p>Configure a project for testing with CTest or old Dart Tcl Client</p>
+<p>This file is the backwards-compatibility version of the CTest module.
+It supports using the old Dart 1 Tcl client for driving dashboard
+submissions as well as testing with CTest.  This module should be
+included in the CMakeLists.txt file at the top of a project.  Typical
+usage:</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="nf">include(</span><span class="nb">Dart</span><span class="nf">)</span>
+<span class="nf">if(</span><span class="no">BUILD_TESTING</span><span class="nf">)</span>
+<span class="w">  </span><span class="c"># ... testing related CMake code ...</span>
+<span class="nf">endif()</span>
+</pre></div>
+</div>
+<p>The BUILD_TESTING option is created by the Dart module to determine
+whether testing support should be enabled.  The default is ON.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

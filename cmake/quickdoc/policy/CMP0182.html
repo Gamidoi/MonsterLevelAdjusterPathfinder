@@ -1,0 +1,58 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0182</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0182">
+<span id="policy:CMP0182"><!--f--></span><h1 class="definition">CMP0182</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 4.0.</span></p>
+</div>
+<p>Create shared library archives by default on AIX.</p>
+<p>CMake 3.30 and below always represented <code class="docutils literal notranslate"><span class="pre">SHARED</span></code> library targets
+as plain shared object <code class="docutils literal notranslate"><span class="pre">.so</span></code> files.  This is consistent with other
+UNIX platforms, but is not the preferred convention on AIX.
+CMake 3.31 added the <span class="target" id="index-0-prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><a class="reference internal" href="prop_tgt/AIX_SHARED_LIBRARY_ARCHIVE.html#prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE" title="AIX_SHARED_LIBRARY_ARCHIVE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code></a> target
+property to create a shared library archive: the shared object <code class="docutils literal notranslate"><span class="pre">.so</span></code>
+file is placed inside an archive <code class="docutils literal notranslate"><span class="pre">.a</span></code> file.  However, the behavior
+was disabled by default for compatibility with existing projects that
+do not set <span class="target" id="index-1-prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><a class="reference internal" href="prop_tgt/AIX_SHARED_LIBRARY_ARCHIVE.html#prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE" title="AIX_SHARED_LIBRARY_ARCHIVE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code></a>.</p>
+<p>CMake 4.0 and above prefer, when <span class="target" id="index-2-prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><a class="reference internal" href="prop_tgt/AIX_SHARED_LIBRARY_ARCHIVE.html#prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE" title="AIX_SHARED_LIBRARY_ARCHIVE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code></a>
+is not set, to enable creation of shared library archives by default
+because it is the preferred convention on AIX.  This policy provides
+compatibility for projects that have not been updated.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior for this policy is to disable shared library
+archives when <span class="target" id="index-3-prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><a class="reference internal" href="prop_tgt/AIX_SHARED_LIBRARY_ARCHIVE.html#prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE" title="AIX_SHARED_LIBRARY_ARCHIVE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code></a> is not set.
+The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior for this policy is to enable shared library
+archives when <span class="target" id="index-4-prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE"><!--f--></span><a class="reference internal" href="prop_tgt/AIX_SHARED_LIBRARY_ARCHIVE.html#prop_tgt:AIX_SHARED_LIBRARY_ARCHIVE" title="AIX_SHARED_LIBRARY_ARCHIVE"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">AIX_SHARED_LIBRARY_ARCHIVE</span></code></a> is not set.</p>
+<p>This policy was introduced in CMake version 4.0.
+It may be set by <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it is not set, CMake does <em>not</em> warn, and uses <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of a policy is
+<span class="target" id="index-0-manual:cmake-policies(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-policies.7.html#manual:cmake-policies(7)" title="cmake-policies(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">deprecated</span> <span class="pre">by</span> <span class="pre">definition</span></code></a>
+and may be removed in a future version of CMake.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

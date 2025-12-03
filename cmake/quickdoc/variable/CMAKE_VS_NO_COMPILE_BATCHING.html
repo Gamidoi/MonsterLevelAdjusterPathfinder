@@ -1,0 +1,44 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_VS_NO_COMPILE_BATCHING</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-vs-no-compile-batching">
+<span id="variable:CMAKE_VS_NO_COMPILE_BATCHING"><!--f--></span><h1 class="definition">CMAKE_VS_NO_COMPILE_BATCHING</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.24.</span></p>
+</div>
+<p>Turn off compile batching when using <a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-generators.7.html#visual-studio-generators"><span class="std std-ref">Visual Studio Generators</span></a>.</p>
+<p>This variable is used to initialize the <span class="target" id="index-0-prop_tgt:VS_NO_COMPILE_BATCHING"><!--f--></span><a class="reference internal" href="prop_tgt/VS_NO_COMPILE_BATCHING.html#prop_tgt:VS_NO_COMPILE_BATCHING" title="VS_NO_COMPILE_BATCHING"><code class="xref cmake cmake-prop_tgt docutils literal notranslate"><span class="pre">VS_NO_COMPILE_BATCHING</span></code></a>
+property on all targets when they are created.  See that target property for
+additional information.</p>
+<section id="example">
+<h2>Example</h2>
+<p>This shows setting the property for the target <code class="docutils literal notranslate"><span class="pre">foo</span></code> using the variable.</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="nf">set(</span><span class="no">CMAKE_VS_NO_COMPILE_BATCHING</span><span class="w"> </span><span class="no">ON</span><span class="nf">)</span>
+<span class="nf">add_library(</span><span class="nb">foo</span><span class="w"> </span><span class="no">SHARED</span><span class="w"> </span><span class="nb">foo.cpp</span><span class="nf">)</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

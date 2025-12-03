@@ -1,0 +1,42 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_MESSAGE_CONTEXT_SHOW</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-message-context-show">
+<span id="variable:CMAKE_MESSAGE_CONTEXT_SHOW"><!--f--></span><h1 class="definition">CMAKE_MESSAGE_CONTEXT_SHOW</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.17.</span></p>
+</div>
+<p>Setting this variable to true enables showing a context with each line
+logged by the <span class="target" id="index-0-command:message"><!--f--></span><a class="reference internal" href="command/message.html#command:message" title="message"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">message()</span></code></a> command (see <span class="target" id="index-0-variable:CMAKE_MESSAGE_CONTEXT"><!--f--></span><a class="reference internal" href="variable/CMAKE_MESSAGE_CONTEXT.html#variable:CMAKE_MESSAGE_CONTEXT" title="CMAKE_MESSAGE_CONTEXT"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_MESSAGE_CONTEXT</span></code></a>
+for how the context itself is specified).</p>
+<p>This variable is an alternative to providing the <code class="docutils literal notranslate"><span class="pre">--log-context</span></code> option
+on the <span class="target" id="index-0-manual:cmake(1)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake.1.html#manual:cmake(1)" title="cmake(1)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">cmake</span></code></a> command line.  Whereas the command line
+option will apply only to that one CMake run, setting
+<code class="docutils literal notranslate"><span class="pre">CMAKE_MESSAGE_CONTEXT_SHOW</span></code> to true as a cache variable will ensure that
+subsequent CMake runs will continue to show the message context.</p>
+<p>Projects should not set <code class="docutils literal notranslate"><span class="pre">CMAKE_MESSAGE_CONTEXT_SHOW</span></code>.  It is intended for
+users so that they may control whether or not to include context with messages.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

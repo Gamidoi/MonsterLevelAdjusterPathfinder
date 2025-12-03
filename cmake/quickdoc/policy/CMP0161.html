@@ -1,0 +1,63 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMP0161</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmp0161">
+<span id="policy:CMP0161"><!--f--></span><h1 class="definition">CMP0161</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.29.</span></p>
+</div>
+<p>The <span class="target" id="index-0-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a> variable defaults to true.</p>
+<p>Before CMake 3.29, the <span class="target" id="index-1-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a> variable is
+unset by default.  When using the <span class="target" id="index-0-cpack_gen:CPack productbuild Generator"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#cpack_gen:CPack productbuild Generator" title="CPack productbuild Generator"><code class="xref cmake cmake-cpack_gen docutils literal notranslate"><span class="pre">CPack</span> <span class="pre">productbuild</span> <span class="pre">Generator</span></code></a>,
+this disables the use of the <code class="docutils literal notranslate"><span class="pre">domains</span></code> attribute in the productbuild
+Distribution XML, and falls back to the <code class="docutils literal notranslate"><span class="pre">auth</span></code> attribute instead.
+These attributes control where a productbuild package is allowed to be
+installed.  But the <code class="docutils literal notranslate"><span class="pre">auth</span></code> attribute has been deprecated by Apple,
+so projects should migrate to using <code class="docutils literal notranslate"><span class="pre">domains</span></code> instead.</p>
+<p>CMake 3.29 and above prefer to use a default value of true for
+<span class="target" id="index-2-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a>, which means <code class="docutils literal notranslate"><span class="pre">domains</span></code> will be used
+by default unless the project explicitly sets
+<span class="target" id="index-3-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a> to false.
+This policy provides compatibility with projects that enabled the
+<span class="target" id="index-1-cpack_gen:CPack productbuild Generator"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#cpack_gen:CPack productbuild Generator" title="CPack productbuild Generator"><code class="xref cmake cmake-cpack_gen docutils literal notranslate"><span class="pre">CPack</span> <span class="pre">productbuild</span> <span class="pre">Generator</span></code></a>, but did not explicitly set
+<span class="target" id="index-4-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior for this policy is to leave
+<span class="target" id="index-5-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a> unset if it hasn't been set.
+The <code class="docutils literal notranslate"><span class="pre">NEW</span></code> behavior for this policy is to use a default value of true for
+<span class="target" id="index-6-variable:CPACK_PRODUCTBUILD_DOMAINS"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/cpack_gen/productbuild.html#variable:CPACK_PRODUCTBUILD_DOMAINS" title="CPACK_PRODUCTBUILD_DOMAINS"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_PRODUCTBUILD_DOMAINS</span></code></a>.</p>
+<p>This policy was introduced in CMake version 3.29.
+It may be set by <span class="target" id="index-0-command:cmake_policy"><!--f--></span><a class="reference internal" href="command/cmake_policy.html#command:cmake_policy" title="cmake_policy"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_policy()</span></code></a> or <span class="target" id="index-0-command:cmake_minimum_required"><!--f--></span><a class="reference internal" href="command/cmake_minimum_required.html#command:cmake_minimum_required" title="cmake_minimum_required"><code class="xref cmake cmake-command docutils literal notranslate"><span class="pre">cmake_minimum_required()</span></code></a>.
+If it is not set, CMake warns, and uses <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior.</p>
+<p>Note that a warning will only be emitted if the
+<span class="target" id="index-0-variable:CPACK_BINARY_&lt;GENNAME&gt;"><!--f--></span><a class="reference internal" href="module/CPack.html#variable:CPACK_BINARY_&lt;GENNAME&gt;" title="CPACK_BINARY_&lt;GENNAME&gt;"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CPACK_BINARY_PRODUCTBUILD</span></code></a> variable is
+set to true and the project is being built for an Apple platform.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">OLD</span></code> behavior of a policy is
+<span class="target" id="index-0-manual:cmake-policies(7)"><!--f--></span><a class="reference internal" href="https://cmake.org/cmake/help/v4.0.2/manual/cmake-policies.7.html#manual:cmake-policies(7)" title="cmake-policies(7)"><code class="xref cmake cmake-manual docutils literal notranslate"><span class="pre">deprecated</span> <span class="pre">by</span> <span class="pre">definition</span></code></a>
+and may be removed in a future version of CMake.</p>
+</div>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

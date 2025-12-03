@@ -1,0 +1,58 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_TASKING_TOOLSET</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-tasking-toolset">
+<span id="variable:CMAKE_TASKING_TOOLSET"><!--f--></span><h1 class="definition">CMAKE_TASKING_TOOLSET</h1>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 3.25.</span></p>
+</div>
+<p>Select the Tasking toolset which provides the compiler</p>
+<p>Architecture compilers are provided by different toolchains with
+incompatible versioning schemes.  Set this variable in a
+<span class="target" id="index-0-variable:CMAKE_TOOLCHAIN_FILE"><!--f--></span><a class="reference internal" href="variable/CMAKE_TOOLCHAIN_FILE.html#variable:CMAKE_TOOLCHAIN_FILE" title="CMAKE_TOOLCHAIN_FILE"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">toolchain</span> <span class="pre">file</span></code></a> so CMake can detect
+the compiler features correctly. If no toolset is specified,
+<code class="docutils literal notranslate"><span class="pre">Standalone</span></code> is assumed.</p>
+<p>Due to the different versioning schemes, the compiler version
+(<span class="target" id="index-0-variable:CMAKE_&lt;LANG&gt;_COMPILER_VERSION"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_COMPILER_VERSION.html#variable:CMAKE_&lt;LANG&gt;_COMPILER_VERSION" title="CMAKE_&lt;LANG&gt;_COMPILER_VERSION"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_COMPILER_VERSION</span></code></a>) depends on the toolset and
+architecture in use. If projects can be built with multiple toolsets or
+architectures, the specified <code class="docutils literal notranslate"><span class="pre">CMAKE_TASKING_TOOLSET</span></code> and the
+automatically determined <span class="target" id="index-0-variable:CMAKE_&lt;LANG&gt;_COMPILER_ARCHITECTURE_ID"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_COMPILER_ARCHITECTURE_ID.html#variable:CMAKE_&lt;LANG&gt;_COMPILER_ARCHITECTURE_ID" title="CMAKE_&lt;LANG&gt;_COMPILER_ARCHITECTURE_ID"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_COMPILER_ARCHITECTURE_ID</span></code></a>
+must be taken into account when comparing against the
+<span class="target" id="index-1-variable:CMAKE_&lt;LANG&gt;_COMPILER_VERSION"><!--f--></span><a class="reference internal" href="variable/CMAKE_LANG_COMPILER_VERSION.html#variable:CMAKE_&lt;LANG&gt;_COMPILER_VERSION" title="CMAKE_&lt;LANG&gt;_COMPILER_VERSION"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_&lt;LANG&gt;_COMPILER_VERSION</span></code></a>.</p>
+<dl>
+<dt><code class="docutils literal notranslate"><span class="pre">TriCore</span></code></dt><dd><p>Compilers are provided by the TriCore toolset.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">SmartCode</span></code></dt><dd><p>Compilers are provided by the SmartCode toolset.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">Standalone</span></code></dt><dd><p>Compilers are provided by the standalone toolsets.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>For the TriCore architecture, the compiler from the TriCore toolset is
+selected as standalone compiler.</p>
+</div>
+</dd>
+</dl>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>

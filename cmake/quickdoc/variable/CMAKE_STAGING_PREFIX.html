@@ -1,0 +1,38 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMAKE_STAGING_PREFIX</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=c989a9fa" />
+    <style type="text/css">
+      /* CLION CMAKE DOCUMENTATION CSS PLACEHOLDER */
+    </style>
+  </head>
+  <body>
+    <div class="document">
+
+      <div class="documentwrapper">
+          <div class="body">
+            
+              <section id="cmake-staging-prefix">
+<span id="variable:CMAKE_STAGING_PREFIX"><!--f--></span><h1 class="definition">CMAKE_STAGING_PREFIX</h1>
+<p>This variable may be set to a path to install to when cross-compiling. This can
+be useful if the path in <span class="target" id="index-0-variable:CMAKE_SYSROOT"><!--f--></span><a class="reference internal" href="variable/CMAKE_SYSROOT.html#variable:CMAKE_SYSROOT" title="CMAKE_SYSROOT"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_SYSROOT</span></code></a> is read-only, or otherwise
+should remain pristine.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">CMAKE_STAGING_PREFIX</span></code> location is also used as a search prefix
+by the <code class="docutils literal notranslate"><span class="pre">find_*</span></code> commands. This can be controlled by setting the
+<span class="target" id="index-0-variable:CMAKE_FIND_NO_INSTALL_PREFIX"><!--f--></span><a class="reference internal" href="variable/CMAKE_FIND_NO_INSTALL_PREFIX.html#variable:CMAKE_FIND_NO_INSTALL_PREFIX" title="CMAKE_FIND_NO_INSTALL_PREFIX"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_FIND_NO_INSTALL_PREFIX</span></code></a> variable.</p>
+<p>If any <code class="docutils literal notranslate"><span class="pre">RPATH</span></code>/<code class="docutils literal notranslate"><span class="pre">RUNPATH</span></code> entries passed to the linker contain the
+<code class="docutils literal notranslate"><span class="pre">CMAKE_STAGING_PREFIX</span></code>, the matching path fragments are replaced
+with the <span class="target" id="index-0-variable:CMAKE_INSTALL_PREFIX"><!--f--></span><a class="reference internal" href="variable/CMAKE_INSTALL_PREFIX.html#variable:CMAKE_INSTALL_PREFIX" title="CMAKE_INSTALL_PREFIX"><code class="xref cmake cmake-variable docutils literal notranslate"><span class="pre">CMAKE_INSTALL_PREFIX</span></code></a>.</p>
+</section>
+
+            
+          </div>
+      </div>
+    </div>
+  </body>
+</html>
